@@ -4,3 +4,5 @@ Welcome to the orangepi-rackmount wiki!
 var = 5
 print(str(var));
 ```
+
+[wo anders hin](andereseite)
