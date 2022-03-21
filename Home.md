@@ -1,6 +1,6 @@
 Welcome to the orangepi-rackmount wiki!
 
-```{Python}
+```python
 var = 5
-print("loll");
+print(str(var));
 ```
